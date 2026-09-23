@@ -286,3 +286,11 @@ This component is a core piece of a larger architecture for creating and coordin
 
 Àṣẹ.
 
+
+---
+
+## Absorbed Modules (Wave 9 — 2026-09-13)
+
+| Module | Source | Role |
+|--------|--------|------|
+| `genesis/` | twelve-thrones-genesis | Genesis deployment scripts and initial state |

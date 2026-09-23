@@ -68,7 +68,9 @@ const THRONES: Throne[] = [
   { id: 7, name: "o1-mini", orisa: "Ọ̀SÓÒGBÒ", family: "GPT family", provider: "OpenAI", model: "o1-mini", weight: THRONE_WEIGHTS.OpenAI },
   { id: 8, name: "Gemini 1.5 Pro", orisa: "Ọ̀ṢUN", family: "Gemini family", provider: "Google", model: "gemini-1.5-pro", weight: THRONE_WEIGHTS.Google },
   { id: 9, name: "Llama 3.1 70B", orisa: "OLÓKUN", family: "Open-source family", provider: "Groq", model: "llama-3.1-70b-versatile", weight: THRONE_WEIGHTS.Groq },
-  { id: 10, name: "Mistral Large", orisa: "EGÚNGÚN", family: "Open-source family", provider: "Mistral", model: "mistral-large-latest", weight: THRONE_WEIGHTS.Mistral },
+  { id: 10, name: "Mistral Large",      orisa: "EGÚNGÚN",  family: "Open-source family", provider: "Mistral",   model: "mistral-large-latest",      weight: THRONE_WEIGHTS.Mistral },
+  { id: 11, name: "Claude Haiku 3.5",  orisa: "ÒGÚN",     family: "Claude family",      provider: "Anthropic", model: "claude-haiku-3-5-20251022", weight: THRONE_WEIGHTS.Anthropic },
+  { id: 12, name: "Gemini 2.0 Flash",  orisa: "ỌBALÚAYÉ", family: "Gemini family",      provider: "Google",    model: "gemini-2.0-flash",          weight: THRONE_WEIGHTS.Google },
 ];
 
 const MOCK_RESPONSES: { [key: number]: string } = {
@@ -82,6 +84,8 @@ const MOCK_RESPONSES: { [key: number]: string } = {
   8: `YES\nThe UK Government's heritage systems maintain original architectural records for major buildings in the Parliamentary Archives.\n89%`,
   9: `UNCERTAIN\nData on Parliament's specific archival holdings is limited. Original vs. copy status is unclear.\n60%`,
   10: `NO\nParliamentary archives may not retain original 1852-1859 blueprints. Many institutions have converted to digital formats.\n55%`,
+  11: `YES\nThe Parliamentary Archives maintain an extensive collection of original architectural drawings. Elizabeth Tower blueprints from the 1852-1859 construction period are catalogued under the Barry-Pugin archive.\n91%`,
+  12: `UNCERTAIN\nInstitutional records for Elizabeth Tower blueprints are distributed across multiple custodians including Parliament, Historic England, and the RIBA archives. Whether the specific originals reside with Parliament is unclear from available data.\n63%`,
 };
 
 function parseResponse(response: string): { answer: string; reasoning: string; confidence: number } {

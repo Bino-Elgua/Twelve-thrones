@@ -68,6 +68,8 @@ const THRONES: Throne[] = [
   { id: 8,  name: "Gemini 1.5 Pro",           orisa: "Ọ̀ṢUN",             family: "Gemini family",        provider: "Google",    model: "gemini-1.5-pro",          endpoint: "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent", weight: THRONE_WEIGHTS.Google },
   { id: 9,  name: "Llama 3.1 70B",            orisa: "OLÓKUN",            family: "Open-source family",   provider: "Groq",      model: "llama-3.1-70b-versatile", endpoint: "https://api.groq.com/openai/v1/chat/completions", weight: THRONE_WEIGHTS.Groq },
   { id: 10, name: "Mistral Large",            orisa: "EGÚNGÚN",           family: "Open-source family",   provider: "Mistral",   model: "mistral-large-latest",    endpoint: "https://api.mistral.ai/v1/chat/completions", weight: THRONE_WEIGHTS.Mistral },
+  { id: 11, name: "Claude Haiku 3.5",        orisa: "ÒGÚN",              family: "Claude family",        provider: "Anthropic", model: "claude-haiku-3-5-20251022", endpoint: "https://api.anthropic.com/v1/messages", weight: THRONE_WEIGHTS.Anthropic },
+  { id: 12, name: "Gemini 2.0 Flash",        orisa: "ỌBALÚAYÉ",          family: "Gemini family",        provider: "Google",    model: "gemini-2.0-flash",        endpoint: "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent", weight: THRONE_WEIGHTS.Google },
 ];
 
 const API_KEYS = {

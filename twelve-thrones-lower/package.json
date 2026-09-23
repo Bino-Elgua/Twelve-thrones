@@ -1,0 +1,42 @@
+{
+  "name": "twelve-thrones-genesis",
+  "version": "1.0.0",
+  "description": "The First On-Chain Epistemology Engine — Distributed consensus with weighted voting, disagreement detection, and epistemic mapping",
+  "main": "ritual-router-v8-ADVANCED.ts",
+  "scripts": {
+    "start": "npx ts-node server-final.ts",
+    "server": "npx ts-node server.ts",
+    "demo": "npx ts-node ritual-router-v8-DEMO.ts",
+    "genesis": "npx ts-node ritual-router-v8-ADVANCED.ts",
+    "archive": "npx ts-node src/arweave.ts",
+    "record": "npx ts-node src/sui.ts",
+    "integrate": "npx ts-node integration-example.ts",
+    "deploy:testnet": "bash deployment/testnet.sh",
+    "deploy:mainnet": "bash deployment/mainnet.sh"
+  },
+  "keywords": [
+    "ai-consensus",
+    "epistemology",
+    "distributed-truth",
+    "sui-blockchain",
+    "arweave",
+    "epistemic-mapping",
+    "disagreement-detection",
+    "weighted-consensus"
+  ],
+  "author": "Twelve Thrones Collective",
+  "license": "MIT",
+  "dependencies": {
+    "@mysten/sui.js": "^0.48.0",
+    "arweave": "^1.14.0",
+    "chromadb": "^1.4.0",
+    "dotenv": "^16.0.0",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
